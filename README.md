@@ -4,7 +4,7 @@
 
 A real-time AI surveillance system using YOLOv8 and Computer Vision to detect:
 
-\- 🔥 Fire hazards
+\- 🔥 Fire hazardss
 
 \- ❓ Unknown / suspicious objects
 
