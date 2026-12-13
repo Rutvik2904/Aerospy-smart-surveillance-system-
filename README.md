@@ -1,4 +1,4 @@
-\# 🔥 AI Fire \& Unknown Object Detection System
+\# 🔥 AI Fire \& Unknown Object Detection System.
 
 
 
